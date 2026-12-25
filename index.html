@@ -121,13 +121,8 @@
     padding:24px 0;border-top:1px solid var(--line);
   }
   .pub:first-of-type{border-top:none;padding-top:4px}
-  .thumb{
-    width:220px;aspect-ratio:16/10;overflow:hidden;position:relative;
-    background:var(--paper);
-    display:flex;align-items:center;justify-content:center;
-  }
-  .thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s ease}
-  .thumb:hover img{transform:scale(1.045)}
+  .thumb{width:100%;min-width:0;align-self:center}
+  .thumb img{display:block;width:100%;height:auto}
   .thumb.ph{
     background:linear-gradient(140deg,#efece3 0%,#f9f7f1 55%,#eeeae0 100%);
     flex-direction:column;gap:10px;
@@ -179,7 +174,6 @@
     .tl-body{border-left:1px solid var(--line);padding:8px 0 18px 20px}
     .tl-body::before{top:12px}
     .pub{grid-template-columns:1fr;gap:16px;padding:22px 0}
-    .thumb{width:100%;aspect-ratio:16/9}
     .simple li{flex-direction:column;gap:6px}
   }
   @media print{
@@ -250,7 +244,7 @@
     <div class="shead"><span class="num">03</span><h2>Publications</h2></div>
 
     <article class="pub">
-      <div class="thumb"><img src="assets/fast3d.jpg" alt="Fast and Faithful 3D Shape Generation teaser: clay-render 3D assets" loading="lazy"></div>
+      <div class="thumb"><img src="assets/fast3d-full.jpg" width="1400" height="673" alt="Fast and Faithful 3D Shape Generation teaser: clay-render 3D assets" loading="lazy"></div>
       <div>
         <h3>Fast and Faithful 3D Shape Generation: Few-Step Distillation and Visibility-Gated Anchoring</h3>
         <div class="pub-meta"><span class="venue">arXiv 2026</span></div>
@@ -259,7 +253,7 @@
     </article>
 
     <article class="pub">
-      <div class="thumb"><img src="assets/tango3d.jpg" alt="Tango3D teaser: dense pixel-to-point correspondence and cross-modal retrieval" loading="lazy"></div>
+      <div class="thumb"><img src="assets/tango3d-full.jpg" width="1400" height="890" alt="Tango3D teaser: dense pixel-to-point correspondence and cross-modal retrieval" loading="lazy"></div>
       <div>
         <h3>Tango3D: Towards Alignment for Global and Local 2D-3D Correspondence</h3>
         <div class="pub-meta"><span class="venue hl">NeurIPS 2026</span></div>
@@ -272,7 +266,7 @@
     </article>
 
     <article class="pub">
-      <div class="thumb"><img src="assets/mvpplus.jpg" alt="MaterialMVP++ bump illustration: low-poly mesh, mesh with bump, and high-poly mesh" loading="lazy"></div>
+      <div class="thumb"><img src="assets/mvpplus-full.jpg" width="1400" height="522" alt="MaterialMVP++ teaser: material generation and bump generation" loading="lazy"></div>
       <div>
         <h3>High-quality Material Generation with Neural Bump Estimation via Multi-view PBR Diffusion</h3>
         <div class="pub-meta"><span class="venue hl">IEEE TPAMI</span></div>
@@ -284,7 +278,7 @@
     </article>
 
     <article class="pub">
-      <div class="thumb"><img src="assets/materialmvp.jpg" alt="MaterialMVP teaser: PBR textured 3D meshes under environment illumination" loading="lazy"></div>
+      <div class="thumb"><img src="assets/materialmvp-full.jpg" width="1400" height="788" alt="MaterialMVP teaser: PBR textured 3D meshes under environment illumination" loading="lazy"></div>
       <div>
         <h3>MaterialMVP: Illumination-Invariant Material Generation via Multi-view PBR Diffusion</h3>
         <div class="pub-meta"><span class="venue hl">ICCV 2025 Highlight</span></div>
@@ -300,7 +294,7 @@
 
     <article class="pub">
       <div class="thumb">
-        <img src="assets/tes-attn.jpg" alt="TES-Attn teaser: 3D and video generation results and speedups" loading="lazy" style="object-fit:contain">
+        <img src="assets/tes-attn.jpg" width="1500" height="790" alt="TES-Attn teaser: 3D and video generation results and speedups" loading="lazy">
       </div>
       <div>
         <h3>TES-Attn: Sparse Attention via Spatial Tessellation and Moment Matching</h3>
@@ -314,7 +308,7 @@
     </article>
 
     <article class="pub">
-      <div class="thumb"><img src="assets/roar3d.jpg" alt="ROAR-3D teaser: professional-grade 3D assets generated from arbitrary view collections" loading="lazy"></div>
+      <div class="thumb"><img src="assets/roar3d-full.jpg" width="1400" height="787" alt="ROAR-3D teaser: professional-grade 3D assets generated from arbitrary view collections" loading="lazy"></div>
       <div>
         <h3>ROAR-3D: Routing Arbitrary Views for High-Fidelity 3D Generation</h3>
         <div class="pub-meta"><span class="venue hl">ECCV 2026</span></div>
@@ -331,7 +325,7 @@
     <div class="shead"><span class="num">04</span><h2>Technical Reports</h2></div>
 
     <article class="pub">
-      <div class="thumb"><img src="assets/hunyuan25.jpg" alt="Hunyuan3D 2.5 teaser grid" loading="lazy"></div>
+      <div class="thumb"><img src="assets/hunyuan25-full.jpg" width="1400" height="1405" alt="Hunyuan3D 2.5 teaser grid" loading="lazy"></div>
       <div>
         <h3>Hunyuan3D 2.5: Towards High-Fidelity 3D Assets Generation with Ultimate Details</h3>
         <div class="pub-meta"><span class="venue hl">Tech Report</span></div>
@@ -341,7 +335,7 @@
     </article>
 
     <article class="pub">
-      <div class="thumb"><img src="assets/hunyuan21.jpg" alt="Hunyuan3D 2.1 teaser" loading="lazy"></div>
+      <div class="thumb"><img src="assets/hunyuan21-full.jpg" width="1400" height="872" alt="Hunyuan3D 2.1 teaser" loading="lazy"></div>
       <div>
         <h3>Hunyuan3D 2.1: From Images to High-Fidelity 3D Assets with Production-Ready PBR Material</h3>
         <div class="pub-meta"><span class="venue hl">Tech Report</span></div>
@@ -351,7 +345,7 @@
     </article>
 
     <article class="pub">
-      <div class="thumb"><img src="assets/hunyuan20.jpg" alt="Hunyuan3D 2.0 teaser" loading="lazy"></div>
+      <div class="thumb"><img src="assets/hunyuan20-full.jpg" width="1400" height="902" alt="Hunyuan3D 2.0 teaser" loading="lazy"></div>
       <div>
         <h3>Hunyuan3D 2.0: Scaling Diffusion Models for High Resolution Textured 3D Assets Generation</h3>
         <div class="pub-meta"><span class="venue hl">Tech Report</span></div>
@@ -361,7 +355,7 @@
     </article>
 
     <article class="pub">
-      <div class="thumb"><img src="assets/hunyuan10.jpg" alt="Hunyuan3D 1.0 teaser" loading="lazy"></div>
+      <div class="thumb"><img src="assets/hunyuan10-full.jpg" width="1400" height="787" alt="Hunyuan3D 1.0 teaser" loading="lazy"></div>
       <div>
         <h3>Hunyuan3D 1.0: A Unified Framework for Text-to-3D and Image-to-3D Generation</h3>
         <div class="pub-meta"><span class="venue hl">Tech Report</span></div>
@@ -371,7 +365,7 @@
     </article>
 
     <article class="pub">
-      <div class="thumb"><img src="assets/studio.jpg" alt="Hunyuan3D Studio teaser" loading="lazy"></div>
+      <div class="thumb"><img src="assets/studio-full.jpg" width="1400" height="787" alt="Hunyuan3D Studio teaser" loading="lazy"></div>
       <div>
         <h3>Hunyuan3D Studio: End-to-End AI Pipeline for Game-Ready 3D Asset Generation</h3>
         <div class="pub-meta"><span class="venue hl">Tech Report</span></div>
